@@ -1,18 +1,30 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Redirecting...</title>
-<!-- Twitter Card meta tags -->
-<meta name="twitter:card" content="summary">
-<meta name="twitter:site" content="@example_handle">
-<meta name="twitter:text:title" content="Olivia & Louis Leaks">
-<meta name="twitter:image" content="https://github.com/Twitterfullvideos/Olivia/blob/main/5846171233072912083.jpg?raw=true">
-<!-- Redirect to YouTube video -->
-<meta http-equiv="refresh" content="0; url= https://youtu.be/bi1lB4sGyHA">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Redirecting...</title>
+
+  <!-- Twitter Card meta tags -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@example_handle">
+  <meta name="twitter:title" content="Olivia & Louis Leaks">
+  <meta name="twitter:image" content="https://github.com/Twitterfullvideos/Olivia/blob/main/5846171233072912083.jpg?raw=true">
+
+  <script>
+    const ua = navigator.userAgent || navigator.vendor || window.opera;
+
+    if (/android/i.test(ua)) {
+      window.location.replace("intent://youtu.be/bi1lB4sGyHA#Intent;package=com.google.android.youtube;scheme=https;S.browser_fallback_url=https%3A%2F%2Fyoutu.be%2Fbi1lB4sGyHA;end");
+    } else if (/iPad|iPhone|iPod/.test(ua) && !window.MSStream) {
+      window.location.replace("vnd.youtube://youtu.be/bi1lB4sGyHA");
+      setTimeout(() => { window.location.replace("https://youtu.be/bi1lB4sGyHA"); }, 1500);
+    } else {
+      window.location.replace("https://youtu.be/bi1lB4sGyHA");
+    }
+  </script>
 </head>
 <body>
-<p>If you are not redirected automatically, follow this <a href="https://youtu.be/bi1lB4sGyHA">link to the video</a>.</p>
+  <p>If you are not redirected automatically, follow this <a href="https://youtu.be/bi1lB4sGyHA">link to the video</a>.</p>
 </body>
 </html>
